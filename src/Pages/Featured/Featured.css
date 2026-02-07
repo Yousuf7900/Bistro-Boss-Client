@@ -1,0 +1,11 @@
+.featured-item {
+    background-image: url('../../Images/home/featured.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.featured-overlay {
+    background-color: rgba(0, 0, 0, 0.6);
+}
